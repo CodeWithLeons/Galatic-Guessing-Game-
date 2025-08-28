@@ -85,9 +85,9 @@ while True:
     if lvl == "simple":
         trial = 3
     elif lvl == "regular":
-        trial = 4
-    elif lvl == "challenging":
         trial = 5
+    elif lvl == "challenging":
+        trial = 8
 
     #constants based on difficulty level
     s_guesser = rd.randint(0, 5)
@@ -170,4 +170,5 @@ while True:
     play_again = reg(play_again)
     if play_again == "q":
         break
+
  
